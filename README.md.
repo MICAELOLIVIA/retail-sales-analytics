@@ -1,0 +1,106 @@
+# 📊 Retail Sales Analytics
+
+## 📌 Sobre o projeto
+
+Projeto de análise de desempenho comercial de uma empresa fictícia do setor varejista, desenvolvido para aplicar conhecimentos em análise de dados, indicadores comerciais e tomada de decisão.
+
+O projeto integra Excel, SQL, Python e Power BI, abrangendo desde a exploração dos dados até a elaboração de recomendações estratégicas.
+
+## 🎯 Objetivos
+
+- Analisar o desempenho comercial da empresa.
+- Identificar tendências de faturamento.
+- Investigar os fatores associados ao crescimento das vendas.
+- Avaliar produtos, categorias e perfil dos clientes.
+- Identificar problemas de qualidade dos dados.
+- Desenvolver recomendações fundamentadas em dados.
+
+## 📊 Principais indicadores
+
+| Indicador | Resultado |
+|---|---:|
+| Faturamento total | R$ 1.682.579,38 |
+| Registros de vendas | 200 |
+| Unidades vendidas | 1.161 |
+| Clientes únicos | 200 |
+| Produtos diferentes | 25 |
+| Categorias | 5 |
+| Estados atendidos | 7 |
+
+**Período analisado:** dezembro de 2024 a junho de 2025.
+
+## 🛠️ Tecnologias
+
+- Microsoft Excel
+- SQL
+- SQLite
+- SQLiteStudio
+- Python — etapa planejada
+- Power BI — etapa planejada
+
+## 📁 Etapas do projeto
+
+### 01 — Excel
+
+- Tratamento e exploração dos dados.
+- Tabelas dinâmicas.
+- Indicadores comerciais.
+- Análise mensal de faturamento.
+- Segmentação de clientes VIP.
+- Interpretação dos resultados.
+
+[Documentação completa do Excel](README_Excel_Portfolio.md)
+
+### 02 — SQL
+
+- Importação e validação dos dados.
+- Verificação de inconsistências e duplicidades.
+- Relacionamento entre tabelas.
+- Análise descritiva e diagnóstica.
+- Crescimento mensal e faturamento acumulado.
+- Curva ABC.
+- Análise de clientes, produtos e estoque.
+- Recomendações comerciais.
+
+[Documentação completa do SQL](README_SQL_Completo.md)
+
+### 03 — Python
+
+Etapa planejada para análise exploratória, tratamento de dados e análise estatística.
+
+### 04 — Power BI
+
+Etapa planejada para desenvolvimento de um dashboard gerencial interativo.
+
+## 🔎 Principais descobertas
+
+- Fevereiro apresentou crescimento de 24,73% no faturamento em relação a janeiro, mesmo com redução de 3,06% nas unidades vendidas.
+- A categoria Alimentos foi a principal contribuição positiva para esse crescimento.
+- Os clientes classificados como VIP representam 36,5% dos clientes e aproximadamente 70,25% do faturamento.
+- A utilização inadequada de INNER JOIN, diante de cadastros incompletos, desconsiderou 85,67% do faturamento.
+- A utilização de LEFT JOIN preservou todos os registros de vendas.
+
+## 💡 Recomendações comerciais
+
+- Investigar os fatores associados ao crescimento das categorias.
+- Aprimorar os cadastros de clientes e produtos.
+- Monitorar a concentração de receita.
+- Avaliar a relação entre estoque e demanda.
+- Acompanhar continuamente os indicadores comerciais.
+
+## ⚠️ Limitações
+
+A base possui finalidade educacional, cadastros complementares incompletos e informações financeiras simplificadas. As recomendações representam oportunidades de investigação, não decisões comerciais definitivas.
+
+## 🚀 Status do projeto
+
+- [x] Excel
+- [x] SQL
+- [ ] Python
+- [ ] Power BI
+
+## 📚 Sobre o desenvolvimento
+
+Projeto de portfólio desenvolvido a partir de uma base educacional, ampliando as atividades originais do curso com investigações comerciais complementares e auxílio de inteligência artificial.
+
+O objetivo é demonstrar a aplicação prática de ferramentas de análise de dados e o desenvolvimento do raciocínio analítico.
